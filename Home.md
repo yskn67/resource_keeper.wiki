@@ -1,5 +1,6 @@
 Welcome to the resource_keeper wiki!
 
-# コマンド
+## 説明
 
 resource_keeperはslackのchannelごとにresource_typeとresourceを管理することができる。
+resource_typeはchannelごとに複数登録でき、resourceはresource_typeごとに複数登録できる。
