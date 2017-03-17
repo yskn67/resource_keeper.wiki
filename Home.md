@@ -2,10 +2,10 @@ Welcome to the resource_keeper wiki!
 
 ## 説明
 
-resource_keeperはslackのchannelごとにresource_typeとresourceを管理することができる。
-resource_typeはchannelごとに複数登録でき、resourceはresource_typeごとに複数登録できる。
-コマンドはresource_keeperとして登録したbotに対してのメンションで実行できる
-例) @rkeeper list
+resource_keeperはslackのchannelごとにresource_typeとresourceを管理することができる。  
+resource_typeはchannelごとに複数登録でき、resourceはresource_typeごとに複数登録できる。  
+コマンドはresource_keeperとして登録したbotに対してのメンションで実行できる。  
+例) @rkeeper list  
 
 ## コマンド(resource_type向け)
 
@@ -25,9 +25,9 @@ resource_typeはchannelごとに複数登録でき、resourceはresource_typeご
 
 ### list [resource_type]
 
-そのchannel内で指定したresource_typeに紐ずくresourceが表示される。
-resourceのlock状況も表示される。
-FIXME: lockしたユーザがいるとメンションが飛ぶ
+そのchannel内で指定したresource_typeに紐ずくresourceが表示される。  
+resourceのlock状況も表示される。  
+FIXME: lockしたユーザがいるとメンションが飛ぶ  
 
 ### add [resource_type] [resource]
 
@@ -44,10 +44,10 @@ FIXME: lockしたユーザがいるとメンションが飛ぶ
 
 ### unlock [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceをunlockする。
-unlockはそのresourceをlockしたユーザしかできない。
+そのchannel内で指定したresource_typeに紐ずくresourceをunlockする。  
+unlockはそのresourceをlockしたユーザしかできない。  
 
 ### force_unlock [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceをunlockする。
-全てのユーザがunlockできる。
+そのchannel内で指定したresource_typeに紐ずくresourceをunlockする。  
+全てのユーザがunlockできる。  
