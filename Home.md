@@ -39,8 +39,8 @@ FIXME: lockしたユーザがいるとメンションが飛ぶ
 
 ### lock [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceをlockする。
-すでにlockしているユーザが存在する場合lockはできない。
+そのchannel内で指定したresource_typeに紐ずくresourceをlockする。  
+すでにlockしているユーザが存在する場合lockはできない。  
 
 ### unlock [resource_type] [resource]
 
