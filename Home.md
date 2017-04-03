@@ -25,29 +25,29 @@ resource_typeはchannelごとに複数登録でき、resourceはresource_typeご
 
 ### list [resource_type]
 
-そのchannel内で指定したresource_typeに紐ずくresourceが表示される。  
+そのchannel内で指定したresource_typeに紐づくresourceが表示される。  
 resourceのlock状況も表示される。  
 FIXME: lockしたユーザがいるとメンションが飛ぶ  
 
 ### add [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceが追加される。
+そのchannel内で指定したresource_typeに紐づくresourceが追加される。
 
 ### remove [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceが削除される。
+そのchannel内で指定したresource_typeに紐づくresourceが削除される。
 
 ### lock [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceをlockする。  
+そのchannel内で指定したresource_typeに紐づくresourceをlockする。  
 すでにlockしているユーザが存在する場合lockはできない。  
 
 ### unlock [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceをunlockする。  
+そのchannel内で指定したresource_typeに紐づくresourceをunlockする。  
 unlockはそのresourceをlockしたユーザしかできない。  
 
 ### force_unlock [resource_type] [resource]
 
-そのchannel内で指定したresource_typeに紐ずくresourceをunlockする。  
+そのchannel内で指定したresource_typeに紐づくresourceをunlockする。  
 全てのユーザがunlockできる。  
